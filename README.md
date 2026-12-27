@@ -9,7 +9,7 @@ https://github.com/Yusif1844/dcit201-assignment-java-22471421
 
 
 ## Project Description
-This assignment demonstrates the four main principles of Object-Oriented Programming (OOP) using Java.
+This assignment demonstrates the four main principles of Object-Oriented Programming (OOP) using Java.Each question represents an OOP principle.
 
 ## Questions
 
